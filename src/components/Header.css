@@ -1,0 +1,46 @@
+.app-header {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--space-4);
+  position: relative;
+  z-index: 10;
+  border-radius: 40px 40px 0 0;
+  margin-top: 20px; /* Safe area top notch */
+}
+
+.app-header.transparent {
+  background: transparent;
+  border: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.header-left, .header-right {
+  width: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-title {
+  flex: 1;
+  text-align: center;
+}
+
+.icon-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-primary);
+  background: rgba(255, 255, 255, 0.2);
+  transition: background 0.2s;
+}
+
+.icon-btn:active {
+  background: rgba(0, 0, 0, 0.05);
+}

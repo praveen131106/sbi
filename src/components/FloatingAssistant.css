@@ -1,0 +1,45 @@
+.fab-assistant {
+  position: absolute;
+  bottom: 100px;
+  right: 20px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-light));
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 10px 20px rgba(10, 46, 101, 0.3);
+  z-index: 99;
+  transition: transform 0.2s ease;
+}
+
+.fab-assistant:hover {
+  transform: scale(1.05);
+}
+
+.fab-assistant:active {
+  transform: scale(0.95);
+}
+
+.fab-assistant .material-symbols-rounded {
+  font-size: 28px;
+  z-index: 2;
+}
+
+.pulse-ring {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: var(--color-primary-light);
+  z-index: 1;
+  animation: pulse 2s infinite ease-out;
+  opacity: 0.6;
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 0.6; }
+  100% { transform: scale(1.6); opacity: 0; }
+}

@@ -1,0 +1,12 @@
+.goal-card {
+  padding: var(--space-4);
+}
+
+.goal-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

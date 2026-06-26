@@ -1,0 +1,82 @@
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(10, 46, 101, 0.1);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 4px solid white;
+  box-shadow: var(--shadow-sm);
+}
+
+.profile-avatar span {
+  font-size: 40px;
+}
+
+.profile-section {
+  padding: 0;
+  overflow: hidden;
+}
+
+.section-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-4);
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  cursor: pointer;
+  background: white;
+  transition: background 0.2s;
+}
+
+.section-item:active {
+  background: rgba(0,0,0,0.02);
+}
+
+.section-item:last-child {
+  border-bottom: none;
+}
+
+.toggle-switch {
+  width: 44px;
+  height: 24px;
+  background: rgba(0,0,0,0.2);
+  border-radius: 12px;
+  position: relative;
+  transition: background 0.3s;
+  cursor: pointer;
+}
+
+.toggle-switch.active {
+  background: var(--color-success);
+}
+
+.toggle-thumb {
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  box-shadow: var(--shadow-sm);
+}
+
+.toggle-switch.active .toggle-thumb {
+  transform: translateX(20px);
+}
+
+.logout-btn {
+  padding: var(--space-4);
+  color: var(--color-danger);
+  border-radius: var(--radius-lg);
+  background: rgba(239, 68, 68, 0.1);
+  transition: background 0.2s;
+}
+
+.logout-btn:active {
+  background: rgba(239, 68, 68, 0.2);
+}

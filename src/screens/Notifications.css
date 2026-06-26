@@ -1,0 +1,43 @@
+.filter-chips {
+  padding-bottom: 4px;
+}
+
+.filter-chip {
+  white-space: nowrap;
+  padding: 6px 16px;
+  border-radius: var(--radius-full);
+  background: white;
+  border: 1px solid rgba(0,0,0,0.05);
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.filter-chip.active {
+  background: var(--color-primary);
+  color: white;
+  border-color: var(--color-primary);
+}
+
+.alert-row {
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.alert-row:active {
+  opacity: 0.7;
+}
+
+.alert-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.border-b { border-bottom: 1px solid rgba(0,0,0,0.05); }
+.pb-4 { padding-bottom: var(--space-4); }
+.leading-relaxed { line-height: 1.5; }

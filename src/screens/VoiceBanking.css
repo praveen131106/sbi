@@ -1,0 +1,63 @@
+.voice-screen-bg {
+  background: linear-gradient(135deg, #1A1A1A, #0A2E65);
+  color: white;
+}
+
+.voice-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.voice-transcript {
+  min-height: 80px;
+  max-width: 80%;
+  margin: 0 auto 40px;
+  animation: fade-in-up 0.5s ease;
+}
+
+.mic-container {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mic-btn {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--color-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  box-shadow: 0 10px 30px rgba(255, 138, 0, 0.4);
+}
+
+.ripple {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: rgba(255, 138, 0, 0.2);
+  animation: ripple-anim 2s infinite cubic-bezier(0.1, 0.5, 0.5, 1);
+  opacity: 0;
+}
+
+.ripple-1 { width: 100px; height: 100px; animation-delay: 0s; }
+.ripple-2 { width: 140px; height: 140px; animation-delay: 0.5s; }
+.ripple-3 { width: 180px; height: 180px; animation-delay: 1s; }
+
+@keyframes ripple-anim {
+  0% { transform: translate(-50%, -50%) scale(0.8); opacity: 0.8; }
+  100% { transform: translate(-50%, -50%) scale(2); opacity: 0; }
+}
+
+@keyframes fade-in-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

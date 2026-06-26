@@ -1,0 +1,52 @@
+.portfolio-card {
+  padding: var(--space-6);
+  padding-bottom: 0;
+}
+
+.portfolio-chart-mock {
+  height: 60px;
+  margin-top: var(--space-4);
+  margin-bottom: -10px; /* pull chart to edge */
+}
+
+.trend-line {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.bg-accent-light { background-color: #FFF7ED; }
+.border-accent { border: 1px solid #FDBA74; }
+.bg-accent { background-color: var(--color-secondary); }
+.text-accent-dark { color: #C2410C; }
+
+.insight-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.assets-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+.asset-card {
+  padding: var(--space-4);
+}
+
+.asset-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.text-green-500 { color: #10B981; }
+.text-red-500 { color: #EF4444; }
