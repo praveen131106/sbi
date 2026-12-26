@@ -7,7 +7,7 @@ const VoiceBanking = ({ currentScreen, setCurrentScreen }) => {
 
   useEffect(() => {
     const timer = setTimeout(() => {
-      setTranscript('Transfer $500 to John Doe');
+      setTranscript('Transfer ₹500 to Rahul');
     }, 2000);
     const timer2 = setTimeout(() => {
       setCurrentScreen('AIChat'); // Redirect back to chat after pretending to process

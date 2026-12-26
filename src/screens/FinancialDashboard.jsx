@@ -38,7 +38,7 @@ const FinancialDashboard = ({ currentScreen, setCurrentScreen }) => {
             </div>
           </div>
           <h2 className="text-3xl font-bold mb-6">
-            {activeTab === 'Expenses' ? '$3,240.50' : activeTab === 'Savings' ? '$1,400.00' : '$6,800.00'}
+            {activeTab === 'Expenses' ? '₹3,240.50' : activeTab === 'Savings' ? '₹1,400.00' : '₹6,800.00'}
           </h2>
 
           {/* Simple CSS Bar Chart Mock */}

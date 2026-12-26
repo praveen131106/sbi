@@ -23,7 +23,7 @@ const Home = ({ currentScreen, setCurrentScreen }) => {
             <span className="text-sm opacity-80">Total Balance</span>
             <span className="material-symbols-rounded">visibility</span>
           </div>
-          <h2 className="text-4xl font-bold mb-1">$24,562.00</h2>
+          <h2 className="text-4xl font-bold mb-1">₹24,562.00</h2>
           <p className="text-sm opacity-80 mb-4">+2.4% from last month</p>
           
           <div className="card-number-mock">
@@ -58,7 +58,7 @@ const Home = ({ currentScreen, setCurrentScreen }) => {
             </div>
             <div>
               <h4 className="font-semibold text-sm">Smart Suggestion</h4>
-              <p className="text-xs text-secondary">You have a $120 AWS bill due tomorrow. Pay now?</p>
+              <p className="text-xs text-secondary">You have a ₹1,200 electricity bill due tomorrow. Pay now?</p>
             </div>
           </div>
         </Card>
@@ -70,9 +70,9 @@ const Home = ({ currentScreen, setCurrentScreen }) => {
         
         <div className="transactions-list flex-col gap-3">
           {[
-            { name: 'Apple Store', date: 'Today, 10:42 AM', amount: '-$999.00', icon: 'laptop_mac' },
-            { name: 'Salary Deposit', date: 'Yesterday', amount: '+$4,200.00', icon: 'payments', positive: true },
-            { name: 'Starbucks', date: 'Yesterday', amount: '-$5.40', icon: 'coffee' }
+            { name: 'Apple Store', date: 'Today, 10:42 AM', amount: '-₹4,999.00', icon: 'laptop_mac' },
+            { name: 'Salary Deposit', date: 'Yesterday', amount: '+₹42,000.00', icon: 'payments', positive: true },
+            { name: 'Starbucks', date: 'Yesterday', amount: '-₹280.00', icon: 'coffee' }
           ].map((tx, i) => (
             <div key={i} className="transaction-item flex-row items-center justify-between p-3 bg-white rounded-xl shadow-sm">
               <div className="flex-row items-center gap-3">
