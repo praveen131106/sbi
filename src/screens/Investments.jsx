@@ -5,10 +5,10 @@ import './Investments.css';
 
 const Investments = ({ currentScreen, setCurrentScreen }) => {
   const portfolio = [
-    { name: 'Mutual Funds', value: '$12,450', return: '+8.4%', icon: 'pie_chart', color: 'blue' },
-    { name: 'Fixed Deposits', value: '$8,000', return: '+6.5%', icon: 'account_balance', color: 'green' },
-    { name: 'Digital Gold', value: '$2,100', return: '+12.1%', icon: 'diamond', color: 'orange' },
-    { name: 'Stocks', value: '$4,320', return: '-1.2%', icon: 'trending_up', color: 'red', negative: true }
+    { name: 'Mutual Funds', value: '₹12,450', return: '+8.4%', icon: 'pie_chart', color: 'blue' },
+    { name: 'Fixed Deposits', value: '₹8,000', return: '+6.5%', icon: 'account_balance', color: 'green' },
+    { name: 'Digital Gold', value: '₹2,100', return: '+12.1%', icon: 'diamond', color: 'orange' },
+    { name: 'Stocks', value: '₹4,320', return: '-1.2%', icon: 'trending_up', color: 'red', negative: true }
   ];
 
   return (
@@ -22,7 +22,7 @@ const Investments = ({ currentScreen, setCurrentScreen }) => {
         <Card variant="gradient" className="portfolio-card mb-6">
           <p className="text-sm opacity-80 mb-1">Total Portfolio Value</p>
           <div className="flex-row items-end gap-3 mb-4">
-            <h2 className="text-4xl font-bold">$26,870.00</h2>
+            <h2 className="text-4xl font-bold">₹26,870.00</h2>
             <div className="return-badge bg-white text-green-600 px-2 py-1 rounded text-sm font-bold flex-row items-center">
               <span className="material-symbols-rounded" style={{fontSize: '16px'}}>arrow_upward</span>
               7.2%

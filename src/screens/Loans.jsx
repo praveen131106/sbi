@@ -45,8 +45,8 @@ const Loans = ({ currentScreen, setCurrentScreen }) => {
         <h3 className="font-bold text-lg mb-3">Pre-approved for you</h3>
         <div className="preapproved-list flex-row gap-4 mb-6 hide-scrollbar">
           {[
-            { type: 'Personal Loan', amount: 'Up to $25,000', icon: 'account_balance_wallet', color: 'blue' },
-            { type: 'Car Loan', amount: 'Up to $40,000', icon: 'directions_car', color: 'orange' }
+            { type: 'Personal Loan', amount: 'Up to ₹2,50,000', icon: 'account_balance_wallet', color: 'blue' },
+            { type: 'Car Loan', amount: 'Up to ₹8,00,000', icon: 'directions_car', color: 'orange' }
           ].map((offer, i) => (
             <Card key={i} className={`offer-card bg-${offer.color}-50`}>
               <div className={`offer-icon text-${offer.color}-500 bg-white mb-3`}>

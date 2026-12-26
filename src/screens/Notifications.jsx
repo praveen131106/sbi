@@ -5,9 +5,9 @@ import './Notifications.css';
 const Notifications = ({ currentScreen, setCurrentScreen }) => {
   const alerts = [
     { type: 'fraud', title: 'Suspicious Login Attempt', desc: 'Unrecognized device from Mumbai, India.', time: '2 mins ago', icon: 'gpp_maybe', color: 'red' },
-    { type: 'bill', title: 'Credit Card Bill Due', desc: '$450.00 due on 15th Oct. Auto-pay is OFF.', time: '1 hour ago', icon: 'receipt_long', color: 'orange' },
-    { type: 'emi', title: 'Home Loan EMI Processed', desc: 'EMI of $1,200 successfully deducted.', time: '2 hours ago', icon: 'home_work', color: 'green' },
-    { type: 'offer', title: 'Pre-approved Loan', desc: 'You are eligible for a personal loan of $25,000.', time: '1 day ago', icon: 'sell', color: 'blue' }
+    { type: 'bill', title: 'Credit Card Bill Due', desc: '₹4,500.00 due on 15th Oct. Auto-pay is OFF.', time: '1 hour ago', icon: 'receipt_long', color: 'orange' },
+    { type: 'emi', title: 'Home Loan EMI Processed', desc: 'EMI of ₹18,500 successfully deducted.', time: '2 hours ago', icon: 'home_work', color: 'green' },
+    { type: 'offer', title: 'Pre-approved Loan', desc: 'You are eligible for a personal loan of ₹2,50,000.', time: '1 day ago', icon: 'sell', color: 'blue' }
   ];
 
   return (

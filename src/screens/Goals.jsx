@@ -23,7 +23,7 @@ const Goals = ({ currentScreen, setCurrentScreen }) => {
       <div className="goals-content animate-fade-in">
         <div className="goals-summary mb-6 text-center">
           <p className="text-sm text-secondary mb-1">Total Saved</p>
-          <h2 className="text-4xl font-bold text-primary">$28,200.00</h2>
+          <h2 className="text-4xl font-bold text-primary">₹28,200.00</h2>
           <p className="text-xs text-secondary mt-1">Across 4 active goals</p>
         </div>
 

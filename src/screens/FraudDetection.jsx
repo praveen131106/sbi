@@ -57,7 +57,7 @@ const FraudDetection = ({ currentScreen, setCurrentScreen }) => {
         <h3 className="font-bold text-lg mb-3">Transaction Alerts</h3>
         <div className="alerts-list flex-col gap-3 mb-6">
           {[
-            { id: 1, title: 'Unusual spending pattern', desc: '$450.00 at Best Buy', time: '2 hours ago', icon: 'warning', color: 'orange' },
+            { id: 1, title: 'Unusual spending pattern', desc: '₹4,500.00 at an electronics store', time: '2 hours ago', icon: 'warning', color: 'orange' },
             { id: 2, title: 'International Transaction', desc: '€12.50 in Paris', time: '1 day ago', icon: 'flight', color: 'blue' }
           ].map(alert => (
             <div key={alert.id} className="alert-item flex-row items-center gap-3">
